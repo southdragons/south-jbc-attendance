@@ -1,0 +1,30 @@
+export const Colors = {
+    primary: '#1E88E5',
+    primaryLight: '#E3F2FD',
+    primaryDark: '#1565C0',
+    background: '#F8FAFE',
+    card: '#FFFFFF',
+    text: '#1A1A2E',
+    textSecondary: '#6B7280',
+    textMuted: '#9CA3AF',
+    border: '#E5E7EB',
+    borderFocus: '#1E88E5',
+    success: '#16A34A',
+    successLight: '#DCFCE7',
+    successBorder: '#BBF7D0',
+    danger: '#DC2626',
+    dangerLight: '#FEE2E2',
+    dangerBorder: '#FECACA',
+    warning: '#EA580C',
+    warningLight: '#FFF7ED',
+    warningBorder: '#FED7AA',
+    white: '#FFFFFF',
+    shadow: '#000000',
+    toastSuccess: '#065F46',
+    toastSuccessBg: '#D1FAE5',
+    toastError: '#991B1B',
+    toastErrorBg: '#FEE2E2',
+  } as const;
+  
+  export default Colors;
+  
